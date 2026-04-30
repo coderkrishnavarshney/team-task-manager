@@ -24,7 +24,7 @@ if (process.env.DATABASE_URL) {
   // Development: SQLite
   sequelize = new Sequelize({
     dialect: 'sqlite',
-    storage: process.env.VERCEL ? '/tmp/database.sqlite' : './database.sqlite',
+    storage: process.env.VERCEL ? ':memory:' : './database.sqlite',
     logging: false
   });
 }
