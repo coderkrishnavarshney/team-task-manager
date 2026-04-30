@@ -1,5 +1,9 @@
 const { Sequelize } = require('sequelize');
 
+// Force Vercel's bundler to include these dependencies 
+// (Sequelize loads them dynamically, which Vercel misses)
+try { require('sqlite3'); require('pg'); require('pg-hstore'); } catch(e) {}
+
 let sequelize;
 
 if (process.env.DATABASE_URL) {
