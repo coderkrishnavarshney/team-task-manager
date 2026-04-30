@@ -10,6 +10,12 @@ TaskFlow is a full-stack web application designed for teams to create projects, 
 - **Dashboard**: View personal task statistics, overdue tasks, and a timeline of recent tasks across projects.
 - **Responsive UI**: A stunning, modern, dark-mode UI with glassmorphism and micro-animations.
 
+## 🔑 Demo / Test Access
+- **Sign up**: You can sign up with your personal email to create your own workspace, projects, and tasks.
+- **Test Login**: If you prefer not to sign up, you can use the following test credentials (assuming the database has been seeded/persisted):
+  - **Email**: test@example.com
+  - **Password**: password123
+
 ## 🛠 Technology Stack
 - **Backend**: Node.js, Express.js
 - **Database**: PostgreSQL (Production) / SQLite (Local Development) via Sequelize ORM
